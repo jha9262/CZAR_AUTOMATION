@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-brand: #6246EA;
+  --color-brand-hover: #5238D4;
+  --color-brand-soft: #F3F0FF;
+
+  --color-fuel-petrol: #12A150;
+  --color-fuel-diesel: #0EA5E9;
+  --color-fuel-lpg: #C2187A;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #111827;
+    background-color: #ffffff;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Print receipt only when printing */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #fm-print-receipt,
+  #fm-print-receipt * {
+    visibility: visible !important;
+  }
+  #fm-print-receipt {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    padding: 8mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

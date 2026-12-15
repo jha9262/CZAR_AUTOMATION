@@ -1,0 +1,6 @@
+{
+  "name": "FuelMaster Forecourt Management",
+  "description": "Enterprise multi-outlet fuel station management, dispenser monitoring, shift operations, decantation, reconciliation, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
